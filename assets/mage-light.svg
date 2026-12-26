@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 280" role="img" aria-label="Flat drawing of an undead mage pulling three network routes into one">
+<style>
+.p{stroke-dasharray:10 90;animation:m 6s linear infinite}
+@keyframes m{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}
+</style>
+<clipPath id="r"><rect width="846" height="280" rx="6"/></clipPath><g clip-path="url(#r)"><rect width="846" height="280" fill="#f0eafd"/>
+<g fill="none" stroke-width="3"><path stroke="#dccffa" d="M0 36H150L190 76M0 116H150L190 76M0 76H846"/><path class="p" stroke="#7c3aed" stroke-width="5" d="M0 36H150L190 76M0 116H150L190 76M0 76H846"/></g>
+<g transform="translate(470)"><circle cy="126" r="112" fill="#dccffa"/><g id="h">
+<path fill="#5b2bc4" d="M30 166 64 104 72 190 40 230Z"/>
+<path fill="#7c3aed" d="M44 204 72 172 92 118 104 164 132 112 142 172 178 136 172 190 214 182 188 222 206 280H40Z"/>
+<path fill="#5b2bc4" d="M58 280 70 226 120 204 166 214 182 280Z"/>
+<path fill="#1d1138" d="M-1 160H26L62 222 52 280H-1Z"/>
+<path fill="#b9a3f5" d="M-1 36H0C32 34 48 56 50 90C51 126 58 152 70 194L52 182 48 204 34 176 22 160H-1Z"/>
+<path fill="#1d1138" d="M-1 62H0C22 62 38 76 38 98C38 122 32 150 14 164H-1Z"/>
+<path fill="#ffffff" d="M-1 58H0C24 58 35 74 35 94C35 106 31 112 28 118L24 140 13 156H-1Z"/>
+<path fill="#d9cdf5" d="M31 112 28 118 24 140 18 148 20 124Z"/>
+<path fill="#1d1138" d="M5 101 29 88 28 106 13 113Z"/>
+<path fill="#7c3aed" d="M12 104 22 98 21 105 14 108Z"/>
+<path fill="#1d1138" d="M-1 110H0L6 122 0 120H-1Z"/>
+<path stroke="#1d1138" stroke-width="2.4" fill="none" d="M0 134H17M0 129V140M6 129V140M12 129V139"/>
+<path fill="#7c3aed" d="M-1 176H0L26 166 54 214 40 280H28L34 218Z"/></g><use href="#h" transform="scale(-1 1)"/><path fill="#7c3aed" d="M0 186 11 202 0 218-11 202Z"/>
+<g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-222 156 -230 134 -226 116M-211 152 -214 126 -208 107M-199 152 -197 126 -190 108M-188 158 -181 138 -172 124M-226 172 -240 160 -243 146"/></g>
+<path fill="#ffffff" d="M-227 154H-184L-190 186H-220Z"/>
+<path fill="#5b2bc4" d="M-226 182H-184L-178 202H-232Z"/>
+<path fill="#7c3aed" d="M-230 200H-180L-150 280H-238Z"/>
+<path fill="#7c3aed" d="M-206 56 -192 76 -206 96 -220 76Z"/></g></g>
+</svg>
