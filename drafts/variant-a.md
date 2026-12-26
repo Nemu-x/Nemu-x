@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nemu-x/Nemu-x/main/assets/mage-dark.svg"><img src="https://raw.githubusercontent.com/Nemu-x/Nemu-x/main/assets/mage-light.svg" width="100%" alt="Kernelmancer: an undead mage pulling three network routes into one"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nemu-x/Nemu-x/main/assets/priest-dark.svg"><img src="https://raw.githubusercontent.com/Nemu-x/Nemu-x/main/assets/priest-light.svg" width="100%" alt="Kernelmancer: a hooded undead priest working at a laptop, with a ring of network nodes as a halo"></picture>
 
 # Nemu-x
 

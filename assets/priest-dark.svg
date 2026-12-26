@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 280" role="img" aria-label="Flat drawing of a hooded undead priest working at a laptop, with a ring of network nodes as a halo">
+<style>
+.o{animation:o 60s linear infinite}
+@keyframes o{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.o{animation:none}}
+</style>
+<clipPath id="r"><rect width="846" height="280" rx="6"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="846" height="280" fill="#1a1230"/>
+<g transform="translate(423 108)"><g class="o" fill="#8b5cf6"><circle r="97" fill="none" stroke="#8b5cf6" stroke-width="3"/><circle cx="0.0" cy="-97.0" r="8"/><circle cx="68.6" cy="-68.6" r="8"/><circle cx="97.0" cy="-0.0" r="8"/><circle cx="68.6" cy="68.6" r="8"/><circle cx="0.0" cy="97.0" r="8"/><circle cx="-68.6" cy="68.6" r="8"/><circle cx="-97.0" cy="0.0" r="8"/><circle cx="-68.6" cy="-68.6" r="8"/></g></g>
+<g transform="translate(423 12)"><path fill="#7c3aed" d="M-1 138H34C70 150 112 168 128 204L142 250H-1Z"/><path transform="scale(-1 1)" fill="#7c3aed" d="M-1 138H34C70 150 112 168 128 204L142 250H-1Z"/>
+<path fill="#5b2bc4" d="M92 250 84 204 104 172C116 180 124 192 128 204L142 250Z"/><path transform="scale(-1 1)" fill="#5b2bc4" d="M92 250 84 204 104 172C116 180 124 192 128 204L142 250Z"/>
+<path fill="#a78bfa" d="M-1 160 38 146 52 154 30 250H14L24 182-1 194Z"/><path transform="scale(-1 1)" fill="#a78bfa" d="M-1 160 38 146 52 154 30 250H14L24 182-1 194Z"/>
+<path fill="#7c3aed" d="M-1 10C14 20 38 28 52 54C64 78 66 118 52 146L34 162-1 172Z"/><path transform="scale(-1 1)" fill="#7c3aed" d="M-1 10C14 20 38 28 52 54C64 78 66 118 52 146L34 162-1 172Z"/>
+<path fill="#5b2bc4" d="M-1 36C26 38 46 62 46 98C46 124 38 142 24 154L-1 162Z"/><path transform="scale(-1 1)" fill="#5b2bc4" d="M-1 36C26 38 46 62 46 98C46 124 38 142 24 154L-1 162Z"/>
+<path fill="#a78bfa" d="M-1 41C24 43 43 65 43 98C43 123 35 140 22 151L-1 158Z"/><path transform="scale(-1 1)" fill="#a78bfa" d="M-1 41C24 43 43 65 43 98C43 123 35 140 22 151L-1 158Z"/>
+<path fill="#0e091c" d="M-1 46C22 48 39 68 39 98C39 122 32 138 20 148L-1 154Z"/><path transform="scale(-1 1)" fill="#0e091c" d="M-1 46C22 48 39 68 39 98C39 122 32 138 20 148L-1 154Z"/>
+<path fill="#ece6f8" d="M-1 62H0C20 62 31 76 31 93C31 104 28 110 24 114L21 130C18 139 10 142 0 142H-1Z"/><path transform="scale(-1 1)" fill="#ece6f8" d="M-1 62H0C20 62 31 76 31 93C31 104 28 110 24 114L21 130C18 139 10 142 0 142H-1Z"/>
+<path fill="#c9bce8" d="M31 98C30 106 28 110 24 114L21 130 15 138 17 116Z"/><path transform="scale(-1 1)" fill="#c9bce8" d="M31 98C30 106 28 110 24 114L21 130 15 138 17 116Z"/>
+<path fill="#0e091c" d="M4 94 25 90C27 101 22 109 14 109C8 109 4 103 4 94Z"/><path transform="scale(-1 1)" fill="#0e091c" d="M4 94 25 90C27 101 22 109 14 109C8 109 4 103 4 94Z"/>
+<circle cx="14" cy="99" r="4" fill="#a78bfa"/><circle cx="-14" cy="99" r="4" fill="#a78bfa"/>
+<path fill="#0e091c" d="M-1 108H0L4 117-1 116Z"/><path transform="scale(-1 1)" fill="#0e091c" d="M-1 108H0L4 117-1 116Z"/>
+<path fill="none" stroke="#0e091c" stroke-width="2" stroke-linecap="round" d="M0 128C6 128 10 127 14 124M4 125V131M10 124V130"/><path transform="scale(-1 1)" fill="none" stroke="#0e091c" stroke-width="2" stroke-linecap="round" d="M0 128C6 128 10 127 14 124M4 125V131M10 124V130"/></g>
+<rect y="248" width="846" height="32" fill="#2d1d57"/>
+<g transform="translate(423)">
+<path fill="#ece6f8" d="M-78 184Q-78 178-72 178H72Q78 178 78 184L84 248H-84Z"/>
+<path fill="none" stroke="#7c3aed" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M-20 202-6 213-20 224M4 226H22"/>
+<g id="f"><path fill="none" stroke="#ece6f8" stroke-width="7" stroke-linecap="round" d="M88 206 74 208M91 217 74 218M91 228 74 228M88 239 76 238"/></g><use href="#f" transform="scale(-1 1)"/>
+</g>
+<g transform="translate(236)"><path fill="#ece6f8" d="M-9 202H9V248H-9Z"/><path fill="#c9bce8" d="M3 202H9V248H3Z"/><path fill="#8b5cf6" d="M0 168C9 180 9 186 7 190C4 196-4 196-7 190C-9 186-9 180 0 168Z"/><path fill="#5b2bc4" d="M-18 242H18V248H-18Z"/></g>
+<g transform="translate(606)"><path fill="none" stroke="#7c3aed" stroke-width="6" d="M14 216H24Q30 216 30 226T24 236H14"/><path fill="#7c3aed" d="M-18 206H18V240Q18 248 10 248H-10Q-18 248-18 240Z"/></g>
+</g>
+</svg>
